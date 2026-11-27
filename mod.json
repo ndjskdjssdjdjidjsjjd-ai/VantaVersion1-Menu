@@ -1,42 +1,5 @@
-{
-  "geode": "1.9.1",
-  "gd": {
-    "win": "2.209",
-    "android": "2.209",
-    "mac": "2.209",
-    "ios": "2.209"
-  },
-  "id": "vanta.vantaversion1-menu",
-  "name": "VantaVersion1-Menu",
-  "version": "v1.0.0",
-  "developer": "Vanta",
-  "description": "Mod menu with macro bot, noclip, HUD labels, unlock icons and animated backgrounds.",
-  "tags": ["utility", "interface", "customization"],
-  "settings": {
-    "hide-menu": {
-      "type": "bool",
-      "name": "Hide Menu",
-      "description": "Hides the Vanta menu button (main menu and pause menu).",
-      "default": false
-    },
-    "background": {
-      "type": "string",
-      "name": "Background",
-      "description": "Animated background used in the main menu and in levels.",
-      "default": "None",
-      "one-of": ["None", "Summer", "Winter", "Fire", "Spring", "Rain", "Custom"]
-    },
-    "custom-image": {
-      "type": "file",
-      "name": "Custom Background Image",
-      "description": "Image used when Background is set to Custom.",
-      "default": "",
-      "control": {
-        "dialog": "open",
-        "filters": [
-          { "files": ["*.png", "*.jpg", "*.jpeg"], "description": "Images" }
-        ]
-      }
-    }
-  }
-}
+"geode": "5.11.2",
+"gd": {
+  "win": "2.209",
+  "android": "2.209"
+},
