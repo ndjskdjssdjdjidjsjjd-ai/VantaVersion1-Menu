@@ -1,8 +1,8 @@
 {
   "geode": "5.11.2",
   "gd": {
-    "win": "2.209",
-    "android": "2.209"
+    "win": "2.2081",
+    "android": "2.2081"
   },
   "id": "vanta.vantaversion1-menu",
   "name": "VantaVersion1-Menu",
