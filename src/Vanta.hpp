@@ -1,7 +1,10 @@
 #pragma once
 #include <Geode/Geode.hpp>
+#include <algorithm>
 #include <chrono>
+#include <cmath>
 #include <deque>
+#include <filesystem>
 #include <string>
 #include <string_view>
 #include <vector>
