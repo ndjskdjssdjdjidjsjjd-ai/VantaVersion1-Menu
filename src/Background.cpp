@@ -1,4 +1,5 @@
 #include "Vanta.hpp"
+#include <algorithm>
 #include <cmath>
 #include <cstdlib>
 
@@ -145,7 +146,7 @@ namespace {
                     float ang = m_t * 1.2f + p.ph;
                     float flutter = 0.35f + 0.65f * fabsf(cosf(m_t + p.ph));
                     float c = cosf(ang), s = sinf(ang);
-                    CCPoint loc[4] = { {p.r, 0}, {0, p.r * 0.5f * flutter}, {-p.r, 0}, {0, -p.r * 0.5f * flutter} };
+                    CCPoint loc[4] = { ccp(p.r, 0), ccp(0, p.r * 0.5f * flutter), ccp(-p.r, 0), ccp(0, -p.r * 0.5f * flutter) };
                     CCPoint v[4];
                     for (int k = 0; k < 4; ++k)
                         v[k] = ccp(p.x + loc[k].x * c - loc[k].y * s, p.y + loc[k].x * s + loc[k].y * c);
