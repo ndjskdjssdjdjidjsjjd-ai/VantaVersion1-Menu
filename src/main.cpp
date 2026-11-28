@@ -67,13 +67,11 @@ class $modify(VantaPlayLayer, PlayLayer) {
         else s.macro.clear();
 
         buildHud();
-        if (m_background) applyBackground(this, m_background, -100);
-        else applyBackground(this, nullptr, -100);
+        applyBackground(this, m_background, -100);
         return true;
     }
 
     void buildHud() {
-        auto ws = CCDirector::get()->getWinSize();
         auto f = m_fields.self();
         f->hud = CCNode::create();
         f->hud->setID("vanta-hud");
@@ -89,7 +87,6 @@ class $modify(VantaPlayLayer, PlayLayer) {
         f->hud->addChild(f->dot);
         m_uiLayer->addChild(f->hud, 50);
         f->lastT = now();
-        (void)ws;
     }
 
     void resetLevel() {
